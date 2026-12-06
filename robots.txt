@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mastrading-eg.github.io/shein-offers/sitemap.xml
